@@ -15,6 +15,7 @@
 ## Stuff I made
 
 - [**smol-infer**](https://github.com/DarkOnGithub/smol-infer) — Lightweight LLM inference engine built with PyTorch and Triton.
+- [**smol-jit**](https://github.com/DarkOnGithub/smol-jit) — A minimal JIT compiler for lazy, static-shape tensor programs.
 - [**oxide**](https://github.com/DarkOnGithub/oxide) — High-performance Rust archiver with parallel compression, encryption, and a custom archive format.
 - [**TerminalRenderer**](https://github.com/DarkOnGithub/TerminalRenderer) — GPU-accelerated terminal video renderer that converts RGB frames into ANSI output.
 - [**WordSearchOCR**](https://github.com/DarkOnGithub/WordSearchOCR) — Word search solver built from scratch in C using OCR, a custom CNN, and probabilistic search.
